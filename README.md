@@ -1,21 +1,35 @@
- <h1 align="center">Hi<picture>              
-  <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fc/512.webp" type="image/webp">       
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fc/512.gif" alt="👋" width="40" height="40">    
-</picture>, I'm Arpan Mukherjee</h1>       
-<h3 align="center">Open-Source Contriuter & Backend-focused full-stack developer from India</h3>       
-  <div align="center">      
-<img src="https://raw.githubusercontent.com/mhardik003/mhardik003/main/gifs/mario.gif" alt="mario banner" width="100%" /></div>    
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arpan200502&label=Profile%20views&color=0e75b6&style=flat" alt="arpan200502" /> </p>
-<h1>💫 About Me:  </h1>  
-◆ &nbsp; First-year MCA student with a clear understanding of DBMS, OOPS, Computer Networks, and Operating Systems.<br>
-◆ &nbsp; Open-source contributor to large-scale production codebases, working with real-world review workflows and CI pipelines.<br>
-◆ &nbsp; Hands-on experience with React and the MERN stack through academic projects and a remote internship.<br>  
-◆ &nbsp; Regularly builds practical Gen AI projects that address real-world problems observed in everyday use  .<br> 
-◆ &nbsp; Experience working with REST APIs, authentication & databases  .<br>  
-◆ &nbsp; Comfortable collaborating in teams using Git & GitHub .<br>
-◆ &nbsp; Focused on writing clean, readable, and maintainable code.<br>
-◆ &nbsp; Hands-on debugging, testing, and performance optimization.<br>
-◆ &nbsp; Continuously learning modern web & AI-assisted tools .<br>
+<h1 align="center">Hi <picture>
+  <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fc/512.webp" type="image/webp">
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b_1f3fc/512.gif" alt="👋" width="38" height="38">
+</picture>, I'm Arpan Mukherjee</h1><p align="center"><strong>Software Engineer · Backend Systems · Applied AI</strong><br>
+Open-source contributor to OpenTelemetry and OpenStreetMap</p><p align="center">
+  <a href="https://www.linkedin.com/in/arpanmukherjee2005/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:arpanmukherjee255@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Arpan"></a>
+  <img src="https://komarev.com/ghpvc/?username=Arpan200502&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat-square" alt="Profile views">
+</p><p align="center">
+  <img src="https://raw.githubusercontent.com/mhardik003/mhardik003/main/gifs/mario.gif" alt="Pixel art banner" width="100%">
+</p>💫 About me
+I'm an MCA student at VIT Vellore, originally from Kolkata, India. I spend most of my time building backend services and full-stack applications. Lately, I've also been writing firmware and experimenting with ways to control desktop apps by voice.
+
+I like the questions that come up once the first version works. What happens when a backend goes down mid-request? If someone corrects an AI-generated task, how do I keep the next run from undoing their edit? Two of my recent projects grew around those questions.
+🌍 Open source
+- OpenTelemetry Java Instrumentation · PR #16311 — Replaced OS version string parsing with structured attributes and added JUnit tests. The change passed 92+ CI checks and was merged.
+- OpenStreetMap · Merged contributions — Contributed 4 merged pull requests covering accessibility, internationalization and UI improvements in Ruby on Rails.
+🛠️ Selected projects
+Obsidian Gateway · Multi-tenant API gateway
+Built a gateway that isolates tenants by API key, enforces global and per-route rate limits, and routes traffic around unhealthy services. Redis response caching cut average latency from 300 ms to 100 ms in my tests.
+
+Built with · Node.js, Express, Redis, MongoDB, Docker, Jenkins, AWS EC2
+AI Meeting & Desktop Assistant
+The browser app links action items to the transcript so users can check who agreed to what. When a meeting is analyzed again, it preserves completed tasks and manual edits, then offers new suggestions for review.
+
+On the desktop, I combined local speech recognition with AI text correction and voice commands for launching apps, editing text and saving files. I also wrote firmware for a touchscreen microphone controller.
+
+Built with · Python, FastAPI, Pydantic, React, TypeScript, faster-whisper, ESP32
+CareerForge · Job search and interview practice
+Brought listings from 4+ hiring platforms into one dashboard. Candidates can assess their fit for a role, tailor a résumé and cover letter, then practice answering interview questions aloud and get AI feedback.
+
+Built with · React, Node.js, Express, MongoDB, Clerk, Razorpay, AWS EC2
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/arpanmukherjee2005) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arpanmukherjee255@gmail.com) 
